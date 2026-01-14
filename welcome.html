@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bem-vindo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .box {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        h2 {
+            color: #1877f2;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Bem-vindo!</h2>
+    <p><strong>Email:</strong> <span id="mostrarEmail"></span></p>
+    <p><strong>Senha:</strong> <span id="mostrarSenha"></span></p>
+</div>
+
+<script>
+    document.getElementById("mostrarEmail").textContent = localStorage.getItem("usrEmail");
+    document.getElementById("mostrarSenha").textContent = localStorage.getItem("usrSenha");
+</script>
+
+</body>
+</html>
